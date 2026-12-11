@@ -1,0 +1,3 @@
+[submodule "firmware/lib/SOES"]
+	path = firmware/lib/SOES
+	url = https://github.com/OpenEtherCATsociety/SOES.git
