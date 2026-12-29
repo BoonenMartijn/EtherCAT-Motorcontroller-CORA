@@ -2,14 +2,6 @@
 
 A general servo drive for robot joints. Values that belong to one joint are settable parameters, not fixed requirements. The CORA shoulder joint is the reference application: the worst case that shows the drive is large enough.
 
-## How to fill this in
-
-- Give each line a number, a reason and a way to test it.
-- Mark unknowns `TBD`, with how and when you'll find out.
-- Priority: **M** = must, **N** = nice to have.
-- Requirements say *what* the board must do. *How* it does that goes in `design_choices.md`.
-- Fill in the lines that drive the most others first.
-
 ## Requirements
 
 ### Electrical input
